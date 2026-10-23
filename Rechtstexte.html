@@ -400,6 +400,47 @@
     .form-action-btn { width: 100%; }
     body.formularansicht main { padding: 24px 18px 48px; }
   }
+
+/* Legal update and dedicated A4 form, 23 October 2026. */
+html{scroll-padding-top:160px}
+section{scroll-margin-top:16px}
+nav.tabs a:focus-visible,.form-action-btn:focus-visible{outline:3px solid #1f3a5f;outline-offset:3px}
+.consumer-notice-link{font-family:system-ui,sans-serif;font-size:14px;margin-bottom:30px;padding:14px 18px;border-left:3px solid var(--accent);background:var(--surface2)}
+.consumer-notice-link a{color:var(--accent)}
+.guarantee-notice{display:block;width:100%;max-width:660px;height:auto;margin:24px auto;background:white}
+.form-actions{flex-wrap:wrap;gap:10px}
+.form-action-btn{white-space:normal;text-align:center}
+.form-help{font-family:system-ui,sans-serif;font-size:14px;line-height:1.55;color:var(--text2);margin:20px 0}
+.withdrawal-paper{background:white;border:1px solid var(--border);padding:28px;font-family:Arial,Helvetica,sans-serif;font-size:15px;line-height:1.5;color:#171717}
+.withdrawal-paper p{margin:0 0 18px}
+.form-recipient{padding:16px 0;margin:0 0 20px;border-top:1px solid #a6a6a6;border-bottom:1px solid #a6a6a6}
+.writing-field{break-inside:avoid;margin:14px 0 0}
+.writing-field>span{display:block;font-weight:600;font-size:13px}
+.writing-field small{font-weight:400;font-size:12px}
+.write-line{height:30px;border-bottom:1px solid #8c8c8c}
+.withdrawal-paper .form-footnote{font-size:12px;margin:18px 0 0}
+body.formularansicht .consumer-notice-link{display:none}
+@media(max-width:640px){.withdrawal-paper{padding:18px}.writing-field>span{font-size:12px}html{scroll-padding-top:145px}nav.tabs{margin-left:-20px;margin-right:-20px;padding-left:20px;padding-right:20px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+@media print {
+  @page{size:A4;margin:16mm}
+  header,footer,.form-actions,.form-help,.consumer-notice-link{display:none!important}
+  html,body{background:white!important;color:black!important}
+  body.print-widerruf main,body.formularansicht main{width:auto;max-width:none;margin:0;padding:0}
+  body.print-widerruf main>section:not(#widerrufsformular),body.formularansicht main>section:not(#widerrufsformular){display:none!important}
+  body.print-widerruf #widerrufsformular,body.formularansicht #widerrufsformular{display:block!important;margin:0;padding:0;border:0;page-break-before:avoid;break-before:avoid}
+  body.print-widerruf #widerrufsformular h1,body.formularansicht #widerrufsformular h1{font:700 19pt/1.2 Arial,sans-serif;margin:0 0 6mm}
+  body.print-widerruf #widerrufsformular .section-meta,body.formularansicht #widerrufsformular .section-meta{font:9pt/1.3 Arial,sans-serif;margin:0 0 6mm;padding:0;border:0}
+  .withdrawal-paper{border:0;padding:0;font:10pt/1.4 Arial,sans-serif}
+  .withdrawal-paper p{margin:0 0 4mm}
+  .form-recipient{padding:3mm 0;margin:0 0 5mm}
+  .writing-field{margin:3mm 0 0}
+  .writing-field>span{font-size:9pt}.writing-field small{font-size:8pt}
+  .write-line{height:8mm}
+  .withdrawal-paper .form-footnote{font-size:8pt;margin:4mm 0 0}
+  .guarantee-notice{max-height:235mm;width:auto;max-width:100%}
+}
+
 </style>
 </head>
 <body>
@@ -414,16 +455,19 @@
       <a href="#widerruf" data-tab="widerruf">Widerrufsbelehrung</a>
       <a href="#widerrufsformular" data-tab="widerrufsformular">Muster-Widerruf</a>
       <a href="#datenschutz" data-tab="datenschutz">Datenschutz</a>
+      <a href="#gewaehrleistung" data-tab="gewaehrleistung">Gewährleistung</a>
     </nav>
   </div>
 </header>
 
 <main>
+<div class="consumer-notice-link"><a href="#gewaehrleistung">EU-Hinweis zur gesetzlichen Gewährleistung ansehen</a></div>
 
   <!-- ============ IMPRESSUM ============ -->
   <section id="impressum">
+
     <h1>Impressum</h1>
-    <div class="section-meta">Anbieterkennzeichnung nach § 5 DDG · <strong>Stand: 20. August 2026</strong></div>
+    <div class="section-meta">Anbieterkennzeichnung nach § 5 DDG · <strong>Stand: 23. Oktober 2026</strong></div>
 
     <h2>Anbieter</h2>
     <div class="contact-block">
@@ -458,61 +502,55 @@
     <h2>Streitbeilegung</h2>
     <p>Die Dripzone GbR ist weder bereit noch verpflichtet, an Streitbeilegungsverfahren vor einer Verbraucherschlichtungsstelle teilzunehmen.</p>
 
-    <h2>Haftungshinweis</h2>
-    <p>Trotz sorgfältiger inhaltlicher Kontrolle übernehmen wir keine Haftung für die Inhalte externer Links. Für den Inhalt der verlinkten Seiten sind ausschließlich deren Betreiber verantwortlich.</p>
-  </section>
+    
+</section>
 
   <!-- ============ AGB ============ -->
   <section id="agb">
+
     <h1>Allgemeine Geschäftsbedingungen</h1>
-    <div class="section-meta">für Verkäufe über die Plattform Vinted · <strong>Stand: 20. August 2026</strong> · Geltungsbereich: Verkäufe der Dripzone GbR über die Plattform Vinted</div>
+    <div class="section-meta">für Verkäufe über die Plattform Vinted · <strong>Stand: 23. Oktober 2026</strong> · Geltungsbereich: Verkäufe der Dripzone GbR über die Plattform Vinted</div>
 
     <h2>§ 1 Geltungsbereich und Vertragspartner</h2>
     <div class="clause"><span class="clause-num">(1)</span> Diese Allgemeinen Geschäftsbedingungen (nachfolgend „AGB") gelten für sämtliche Verträge, die über die Plattform Vinted zwischen der <strong>Dripzone GbR, Töpferecke 3, 02906 Kreba-Neudorf</strong>, vertreten durch die geschäftsführenden Gesellschafter <strong>Johannes Perschmann</strong> und <strong>Martin Stein</strong> (nachfolgend „Verkäufer"), und Käufern abgeschlossen werden.</div>
     <div class="clause"><span class="clause-num">(2)</span> Der Verkäufer handelt als Unternehmer im Sinne des § 14 BGB. Diese AGB richten sich grundsätzlich an Verbraucher im Sinne des § 13 BGB. Sofern ein Käufer bei Vertragsschluss nicht ausdrücklich als Unternehmer auftritt, wird der Vertrag als Verbrauchervertrag behandelt.</div>
     <div class="clause"><span class="clause-num">(3)</span> Diese AGB gelten ausschließlich für Verkäufe über die Plattform Vinted. Sie können vor Vertragsschluss eingesehen, gespeichert und ausgedruckt werden.</div>
-    <div class="clause"><span class="clause-num">(4)</span> Abweichende, entgegenstehende oder ergänzende Bedingungen des Käufers finden keine Anwendung, es sei denn, ihrer Geltung wird ausdrücklich schriftlich zugestimmt.</div>
+    <div class="clause"><span class="clause-num">(4)</span> Abweichende, entgegenstehende oder ergänzende Bedingungen des Käufers finden keine Anwendung, es sei denn, ihrer Geltung wird ausdrücklich zugestimmt. Individuelle Vereinbarungen haben unabhängig von ihrer Form Vorrang.</div>
 
     <h2>§ 2 Vertragsschluss</h2>
-    <div class="clause"><span class="clause-num">(1)</span> Der Bestellvorgang erfolgt über die von Vinted bereitgestellte Benutzeroberfläche. Der Käufer wählt den gewünschten Artikel über die Kauf-Funktion aus, gibt die von Vinted verlangten Zahlungs- und Versandangaben ein und schließt den von Vinted vorgesehenen Bestell- und Zahlungsvorgang ab.</div>
-    <div class="clause"><span class="clause-num">(2)</span> Der Kaufvertrag zwischen Verkäufer und Käufer kommt mit erfolgreicher Bestätigung der Transaktion durch Vinted nach Abschluss des dort vorgesehenen Bestell- und Zahlungsvorgangs zustande. Maßgeblich ist der im konkreten Kaufvorgang von Vinted dokumentierte Ablauf.</div>
-    <div class="clause"><span class="clause-num">(3)</span> Die Plattform Vinted ist nicht Vertragspartei des Kaufvertrags zwischen Verkäufer und Käufer. Vinted stellt die technische Plattform sowie die von Vinted angebotenen Zahlungs-, Versand- und Käuferschutzfunktionen bereit.</div>
-    <div class="clause"><span class="clause-num">(4)</span> Der Verkäufer speichert den individuellen Vertragstext nicht außerhalb der von Vinted bereitgestellten Transaktionsdaten. Soweit Vinted Bestell- und Transaktionsdaten im Nutzerkonto bereitstellt, richtet sich deren Verfügbarkeit nach den jeweils geltenden Funktionen und Bedingungen von Vinted.</div>
-    <div class="clause"><span class="clause-num">(5)</span> Die Vertragssprache ist Deutsch.</div>
-
-    <h2>§ 3 Preise und Zahlungsbedingungen</h2>
-    <div class="clause"><span class="clause-num">(1)</span> Alle auf der Plattform Vinted angegebenen Preise sind Endpreise in Euro. Versandkosten werden gesondert ausgewiesen.</div>
-    <div class="clause"><span class="clause-num">(2)</span> Soweit die gesetzlichen Voraussetzungen vorliegen, erfolgt der Verkauf unter Anwendung der Differenzbesteuerung gemäß § 25a UStG. In diesen Fällen wird die Umsatzsteuer nicht gesondert ausgewiesen. Ein Vorsteuerabzug ist nicht möglich.</div>
-    <div class="clause"><span class="clause-num">(3)</span> In Fällen, in denen die Voraussetzungen der Differenzbesteuerung nicht vorliegen, erfolgt der Verkauf unter Anwendung der gesetzlichen Regelbesteuerung.</div>
-    <div class="clause"><span class="clause-num">(4)</span> Die Zahlungsabwicklung erfolgt ausschließlich über die von Vinted im Rahmen des jeweiligen Kaufvorgangs bereitgestellten Zahlungsarten. Der Käufer leistet die Zahlung innerhalb des von Vinted vorgesehenen Bestell- und Zahlungsvorgangs; die technische Zahlungsabwicklung und Freigabe der Zahlung richten sich nach den Funktionen von Vinted.</div>
-    <div class="clause"><span class="clause-num">(5)</span> Eine Rechnung wird auf Anfrage des Käufers ausgestellt. Bei Kaufpreisen unter 250,00 EUR erfolgt die Rechnungstellung als Kleinbetragsrechnung gemäß § 33 UStDV.</div>
-
-    <h2>§ 4 Lieferung und Versand</h2>
-    <div class="clause"><span class="clause-num">(1)</span> Die Lieferung der Ware erfolgt ausschließlich über die von Vinted im Rahmen des jeweiligen Angebots bereitgestellten Versandoptionen.</div>
-    <div class="clause"><span class="clause-num">(2)</span> Die Versandkosten richten sich nach den bei Vinted im Rahmen des jeweiligen Angebots ausgewiesenen Preisen und werden vom Käufer getragen.</div>
-    <div class="clause"><span class="clause-num">(3)</span> Die Lieferung erfolgt an die vom Käufer im Bestellprozess über Vinted angegebene Lieferadresse. Für die Richtigkeit und Vollständigkeit der vom Käufer übermittelten Lieferdaten ist ausschließlich der Käufer verantwortlich.</div>
-    <div class="clause"><span class="clause-num">(4)</span> Der Versand erfolgt innerhalb der von Vinted für die jeweilige Bestellung angezeigten oder vorgesehenen Versandfrist. Soweit im Einzelfall keine konkrete Frist angezeigt wird, erfolgt der Versand ohne unangemessene Verzögerung nach erfolgreicher Bestätigung der Bestellung.</div>
-    <div class="clause"><span class="clause-num">(5)</span> <strong>Gefahrübergang bei Verbrauchern:</strong> Bei Verträgen mit Verbrauchern geht die Gefahr des zufälligen Untergangs und der zufälligen Verschlechterung der Ware erst mit Übergabe der Ware an den Käufer auf diesen über (§ 475 Abs. 2 BGB).</div>
-    <div class="clause"><span class="clause-num">(6)</span> <strong>Gefahrübergang bei Unternehmern:</strong> Bei Verträgen mit Unternehmern geht die Gefahr des zufälligen Untergangs und der zufälligen Verschlechterung der Ware mit Übergabe an das Versandunternehmen auf den Käufer über.</div>
-
-    <h2>§ 5 Widerrufsrecht</h2>
-    <div class="clause"><span class="clause-num">(1)</span> Verbrauchern steht ein gesetzliches Widerrufsrecht von vierzehn (14) Tagen zu. Die Einzelheiten ergeben sich aus der separaten <a href="#widerruf" style="color:var(--accent)">Widerrufsbelehrung</a>, die dem Käufer vor Vertragsschluss zur Verfügung gestellt wird und die fester Bestandteil dieser AGB ist.</div>
-    <div class="clause"><span class="clause-num">(2)</span> Der Widerruf kann unmittelbar gegenüber der Dripzone GbR unter den in der Widerrufsbelehrung genannten Kontaktdaten durch eine eindeutige Erklärung ausgeübt werden. Zusätzlich können die von Vinted im jeweiligen Bestellablauf bereitgestellten Funktionen zur Stornierung, Rückgabe oder Rückerstattung genutzt werden.</div>
-    <div class="clause"><span class="clause-num">(3)</span> Solange eine Bestellung noch nicht versandt wurde, kann der Käufer nach dem derzeitigen Vinted-Ablauf im Chat über die Bestellinformationen die Funktion „Bestellung stornieren“ nutzen und einen Grund auswählen. Nach Zustellung kann über „Ich habe ein Problem“ eine Rückgabe oder Rückerstattung angestoßen werden; die weitere Abwicklung erfolgt über die von Vinted bereitgestellten Optionen. Diese Plattformfunktionen sind zusätzliche Abwicklungswege und beschränken das gesetzliche Widerrufsrecht nicht.</div>
-    <div class="clause"><span class="clause-num">(4)</span> Ein <a href="#widerrufsformular" style="color:var(--accent)">Muster-Widerrufsformular</a> wird dem Käufer vor Vertragsschluss zur Verfügung gestellt. Die Verwendung des Musters ist nicht zwingend.</div>
-
-    <h2>§ 6 Gewährleistung</h2>
-    <div class="clause"><span class="clause-num">(1)</span> Für die angebotenen Waren gelten die gesetzlichen Gewährleistungsrechte.</div>
-    <div class="clause"><span class="clause-num">(2)</span> Bei <strong>gebrauchten Waren</strong> gelten die gesetzlichen Gewährleistungsfristen nach §§ 438, 475 BGB. Eine Verkürzung der Gewährleistungsfrist auf ein Jahr bei gebrauchten Waren gemäß § 476 Abs. 2 BGB ist nur wirksam, wenn der Käufer <strong>vor Abgabe seiner Vertragserklärung</strong> eigens darüber informiert wurde und die Verkürzung im Vertrag ausdrücklich und gesondert vereinbart wurde. Eine solche gesonderte Vereinbarung erfolgt nicht im Rahmen dieser AGB.</div>
-    <div class="clause"><span class="clause-num">(3)</span> Die Beschaffenheit der Ware ergibt sich aus der jeweiligen Artikelbeschreibung auf der Plattform Vinted, einschließlich der dort dokumentierten Zustandsangaben und Mängelhinweise. Gebrauchsspuren und altersbedingte Erscheinungsmerkmale, die in der Artikelbeschreibung benannt sind, stellen keinen Mangel dar.</div>
-    <div class="clause"><span class="clause-num">(4)</span> Die gesetzliche Beweislastumkehr zugunsten des Verbrauchers gemäß § 477 BGB bleibt unberührt.</div>
-    <div class="clause"><span class="clause-num">(5)</span> Die Haftung für Mängel richtet sich im Übrigen nach § 7 dieser AGB.</div>
-
-    <h2>§ 7 Haftung</h2>
+<div class="clause"><span class="clause-num">(1)</span> Der Bestellvorgang erfolgt über die von Vinted bereitgestellte Benutzeroberfläche. Der Käufer wählt den gewünschten Artikel aus und durchläuft die dort angebotenen Bestell- und Zahlungsschritte. Vor der verbindlichen Bestellung können die eingegebenen Angaben überprüft und über die verfügbaren Funktionen berichtigt werden.</div>
+<div class="clause"><span class="clause-num">(2)</span> Der Kaufvertrag wird zwischen der Dripzone GbR und dem Käufer geschlossen. Maßgeblich sind die im konkreten Kaufvorgang abgegebenen Erklärungen und die Bestätigung der Transaktion. Vinted ist nicht Verkäufer der Ware.</div>
+<div class="clause"><span class="clause-num">(3)</span> Wir speichern die für die Vertragsabwicklung und die gesetzliche Aufbewahrung erforderlichen Bestell-, Kommunikations-, Zahlungs- und Belegdaten. Ein eigenes Kundenkonto oder dauerhaftes Online-Vertragsarchiv wird auf dieser Rechtstextseite nicht bereitgestellt. Die Verfügbarkeit von Daten im Vinted-Nutzerkonto richtet sich nach den Funktionen und Bedingungen von Vinted.</div>
+<div class="clause"><span class="clause-num">(4)</span> Die gesetzlichen Pflichten zur Bereitstellung einer Vertragsbestätigung auf einem dauerhaften Datenträger bleiben unberührt. Diese Rechtstexte können über den Browser gespeichert und ausgedruckt werden.</div>
+<div class="clause"><span class="clause-num">(5)</span> Die Vertragssprache ist Deutsch.</div>
+<h2>§ 3 Preise und Zahlungsbedingungen</h2>
+<div class="clause"><span class="clause-num">(1)</span> Alle angegebenen oder individuell vereinbarten Preise sind Endpreise in Euro einschließlich gesetzlich anfallender Steuern. Zusätzliche Versandkosten und der Gesamtbetrag werden vor der verbindlichen Bestellung ausgewiesen. Etwaige von Vinted für eigene Leistungen erhobene Gebühren werden im dortigen Bestellvorgang gesondert angezeigt.</div>
+<div class="clause"><span class="clause-num">(2)</span> Soweit die gesetzlichen Voraussetzungen vorliegen, erfolgt der Verkauf unter Anwendung der Differenzbesteuerung gemäß § 25a UStG. In diesen Fällen wird die Umsatzsteuer nicht gesondert ausgewiesen. Ein Vorsteuerabzug ist nicht möglich.</div>
+<div class="clause"><span class="clause-num">(3)</span> In Fällen, in denen die Voraussetzungen der Differenzbesteuerung nicht vorliegen, erfolgt der Verkauf unter Anwendung der gesetzlichen Regelbesteuerung.</div>
+<div class="clause"><span class="clause-num">(4)</span> Die Zahlung erfolgt über die im jeweiligen Vinted-Bestellvorgang angebotenen Zahlungsarten und die hierfür eingesetzten Zahlungsdienstleister. Vinted nennt als mögliche Anbieter des Vinted-Geldbeutels MangoPay SA, Adyen N.V. und Vinted Pay UAB. Maßgeblich ist der für die betreffende Transaktion beziehungsweise den betreffenden Geldbeutel eingesetzte Anbieter. Gesetzliche Rechte gegenüber der Dripzone GbR bleiben von den Bedingungen und Abläufen der Zahlungsdienstleister unberührt.</div>
+<div class="clause"><span class="clause-num">(5)</span> Eine Rechnung wird auf Anfrage ausgestellt; gesetzliche Pflichten zur Rechnungserteilung bleiben unberührt. Soweit die gesetzlichen Voraussetzungen vorliegen, kann eine Rechnung mit einem Gesamtbetrag bis einschließlich 250,00 EUR als Kleinbetragsrechnung gemäß § 33 UStDV ausgestellt werden. Gesetzliche Ausnahmen bleiben unberührt.</div>
+<h2>§ 4 Lieferung und Versand</h2>
+<div class="clause"><span class="clause-num">(1)</span> Für den Versand gelten die im jeweiligen Vinted-Bestellvorgang angebotenen Versandoptionen.</div>
+<div class="clause"><span class="clause-num">(2)</span> Die vom Käufer zu tragenden Versandkosten, das Liefergebiet und die konkrete Lieferzeit werden vor der verbindlichen Bestellung im Angebot beziehungsweise im Nachrichtenaustausch genannt. Maßgeblich ist die vereinbarte Lieferzeit.</div>
+<div class="clause"><span class="clause-num">(3)</span> Die Lieferung erfolgt an die im Bestellprozess vereinbarte Lieferadresse. Der Käufer wird gebeten, die mitgeteilten Adressdaten auf Richtigkeit zu prüfen und Änderungen unverzüglich mitzuteilen.</div>
+<div class="clause"><span class="clause-num">(4)</span> Bei Verbrauchern tragen wir grundsätzlich das Risiko des Verlustes oder der Beschädigung auf dem Transportweg bis zur Übergabe der Ware. Die gesetzliche Ausnahme bei einem vom Verbraucher selbst beauftragten, zuvor nicht von uns benannten Transporteur bleibt unberührt (§ 475 Abs. 2 BGB).</div>
+<div class="clause"><span class="clause-num">(5)</span> Bei Unternehmern geht die Transportgefahr mit Übergabe an das Versandunternehmen auf den Käufer über.</div>
+<h2>§ 5 Widerrufsrecht</h2>
+<div class="clause"><span class="clause-num">(1)</span> Verbrauchern steht ein gesetzliches Widerrufsrecht von vierzehn Tagen zu. Die Einzelheiten, insbesondere Fristbeginn und Ausnahmen, ergeben sich aus der <a href="#widerruf">Widerrufsbelehrung</a>.</div>
+<div class="clause"><span class="clause-num">(2)</span> Der Widerruf kann durch eine eindeutige Erklärung gegenüber der Dripzone GbR ausgeübt werden, insbesondere durch eine Nachricht im Vinted-Chat, per E-Mail an <a href="mailto:driptothezone@gmail.com">driptothezone@gmail.com</a> oder per Post an die in der Widerrufsbelehrung genannte Anschrift. Die Nutzung eines bestimmten Formulars oder einer bestimmten Plattformfunktion ist nicht vorgeschrieben.</div>
+<div class="clause"><span class="clause-num">(3)</span> Zusätzlich können die im jeweiligen Vinted-Bestellvorgang verfügbaren Funktionen genutzt werden. Die Voraussetzungen und Fristen des plattformeigenen Rückerstattungsverfahrens beschränken weder das gesetzliche Widerrufsrecht noch gesetzliche Mängelrechte gegenüber der Dripzone GbR.</div>
+<div class="clause"><span class="clause-num">(4)</span> Das <a href="#widerrufsformular">Muster-Widerrufsformular</a> ist auf dieser Seite abrufbar und kann ausgedruckt oder als PDF heruntergeladen werden. Seine Verwendung ist freiwillig.</div>
+<h2>§ 6 Gewährleistung</h2>
+<div class="clause"><span class="clause-num">(1)</span> Für die angebotenen Waren gelten die gesetzlichen Mängelrechte. Die Verjährungsfrist für Mängelansprüche beträgt bei den angebotenen Waren grundsätzlich zwei Jahre ab Ablieferung; dies gilt auch für gebrauchte Waren. Eine Verkürzung auf ein Jahr wird durch diese AGB nicht vereinbart. Gesetzliche Sonderregelungen, insbesondere zur Hemmung, zum Neubeginn und zum Ablauf der Verjährung, bleiben unberührt.</div>
+<div class="clause"><span class="clause-num">(2)</span> Wird bei einem ab dem 31. Juli 2026 geschlossenen Verbrauchsgüterkauf Nacherfüllung durch Nachbesserung geleistet, verlängert sich die ursprüngliche Verjährungsfrist für Mängelansprüche einmalig um zwölf Monate (§ 475e Abs. 5 BGB). Vor der Nacherfüllung informieren wir den Verbraucher entsprechend den gesetzlichen Vorgaben über sein Wahlrecht zwischen Nachbesserung und Ersatzlieferung sowie diese Verlängerung.</div>
+<div class="clause"><span class="clause-num">(3)</span> Die vereinbarte Beschaffenheit ergibt sich aus der Artikelbeschreibung und den individuellen Vereinbarungen, einschließlich der mitgeteilten Zustandsangaben und Mängelhinweise. Bei Verbraucherverträgen gelten für Abweichungen von den objektiven Anforderungen die gesetzlichen Voraussetzungen des § 476 Abs. 1 BGB; eine bloße Erwähnung in diesen AGB ersetzt die erforderliche gesonderte Information und Vereinbarung nicht.</div>
+<div class="clause"><span class="clause-num">(4)</span> Die gesetzliche Beweislastumkehr zugunsten des Verbrauchers gemäß § 477 BGB bleibt unberührt.</div>
+<div class="clause"><span class="clause-num">(5)</span> Für Schadensersatzansprüche gilt ergänzend § 7. Die übrigen gesetzlichen Mängelrechte bleiben unberührt. Den allgemeinen EU-Hinweis zur gesetzlichen Gewährleistung finden Sie <a href="#gewaehrleistung">hier</a>.</div>
+<h2>§ 7 Haftung</h2>
     <div class="clause"><span class="clause-num">(1)</span> Der Verkäufer haftet unbeschränkt bei Vorsatz und grober Fahrlässigkeit.</div>
     <div class="clause"><span class="clause-num">(2)</span> Bei leichter Fahrlässigkeit haftet der Verkäufer nur bei Verletzung einer wesentlichen Vertragspflicht (Kardinalpflicht), deren Erfüllung die ordnungsgemäße Durchführung des Vertrags überhaupt erst ermöglicht und auf deren Einhaltung der Käufer regelmäßig vertrauen darf. In diesem Fall ist die Haftung auf den vorhersehbaren, vertragstypischen Schaden begrenzt.</div>
     <div class="clause"><span class="clause-num">(3)</span> Die Haftung für Schäden aus der Verletzung des Lebens, des Körpers oder der Gesundheit bleibt unberührt.</div>
-    <div class="clause"><span class="clause-num">(4)</span> Die Haftung nach dem Produkthaftungsgesetz (ProdHaftG) sowie bei arglistigem Verschweigen eines Mangels bleibt unberührt.</div>
+    <div class="clause"><span class="clause-num">(4)</span> Die Haftung nach dem Produkthaftungsgesetz (ProdHaftG), bei arglistigem Verschweigen eines Mangels sowie aus einer übernommenen Garantie bleibt unberührt. Sonstige gesetzlich zwingende Haftung wird nicht beschränkt.</div>
     <div class="clause"><span class="clause-num">(5)</span> Eine weitergehende Haftung des Verkäufers ist ausgeschlossen.</div>
 
     <h2>§ 8 Eigentumsvorbehalt</h2>
@@ -525,13 +563,15 @@
     <div class="clause"><span class="clause-num">(1)</span> Es gilt das Recht der Bundesrepublik Deutschland unter Ausschluss des UN-Kaufrechts. Bei Verbrauchern gilt diese Rechtswahl nur insoweit, als nicht der gewährte Schutz durch zwingende Bestimmungen des Rechts des Staates entzogen wird, in dem der Verbraucher seinen gewöhnlichen Aufenthalt hat.</div>
     <div class="clause"><span class="clause-num">(2)</span> Erfüllungsort und ausschließlicher Gerichtsstand für alle Streitigkeiten aus diesem Vertrag mit Kaufleuten, juristischen Personen des öffentlichen Rechts oder öffentlich-rechtlichen Sondervermögen ist der Sitz des Verkäufers.</div>
     <div class="clause"><span class="clause-num">(3)</span> Sollten einzelne Bestimmungen dieser AGB ganz oder teilweise unwirksam oder undurchführbar sein oder werden, so wird hierdurch die Gültigkeit der übrigen Bestimmungen nicht berührt. An die Stelle der unwirksamen oder undurchführbaren Bestimmung tritt die gesetzliche Regelung.</div>
-    <div class="clause"><span class="clause-num">(4)</span> Änderungen und Ergänzungen dieser AGB bedürfen der Textform. Dies gilt auch für die Änderung dieser Textformklausel selbst.</div>
-  </section>
+    <div class="clause"><span class="clause-num">(4)</span> Individuelle Vereinbarungen zwischen uns und dem Käufer haben unabhängig von ihrer Form Vorrang vor diesen AGB.</div>
+  
+</section>
 
   <!-- ============ WIDERRUFSBELEHRUNG ============ -->
   <section id="widerruf">
+
     <h1>Widerrufsbelehrung</h1>
-    <div class="section-meta">für Verkäufe über die Plattform Vinted · <strong>Stand: 20. August 2026</strong> · Rechtsgrundlage: Anlage 1 zu Art. 246a § 1 Abs. 2 Satz 2 EGBGB</div>
+    <div class="section-meta">für Verkäufe über Vinted · <strong>Stand: 23. Oktober 2026</strong> · Rechtsgrundlage: Anlage 1 zu Art. 246a § 1 Abs. 2 Satz 2 EGBGB</div>
 
     <h2>Widerrufsrecht</h2>
     <p>Sie haben das Recht, binnen <strong>vierzehn (14) Tagen</strong> ohne Angabe von Gründen diesen Vertrag zu widerrufen.</p>
@@ -542,7 +582,7 @@
     </ul>
 
     <h2>Ausübung des Widerrufsrechts</h2>
-    <p>Um Ihr Widerrufsrecht auszuüben, müssen Sie uns mittels einer eindeutigen Erklärung (z. B. ein mit der Post versandter Brief oder eine E-Mail) über Ihren Entschluss, diesen Vertrag zu widerrufen, informieren. Sie können dafür das <a href="#widerrufsformular" style="color:var(--accent)">beigefügte Muster-Widerrufsformular</a> verwenden, das jedoch nicht vorgeschrieben ist.</p>
+    <p>Um Ihr Widerrufsrecht auszuüben, müssen Sie uns mittels einer eindeutigen Erklärung (z. B. eine Nachricht im Vinted-Chat, ein mit der Post versandter Brief oder eine E-Mail) über Ihren Entschluss, diesen Vertrag zu widerrufen, informieren. Sie können dafür das <a href="#widerrufsformular">beigefügte Muster-Widerrufsformular</a> verwenden, das jedoch nicht vorgeschrieben ist.</p>
 
     <p>Unsere Kontaktdaten lauten:</p>
 
@@ -551,19 +591,16 @@
       <div class="line">Töpferecke 3</div>
       <div class="line">02906 Kreba-Neudorf</div>
       <div class="line">Deutschland</div>
-      <div class="line" style="margin-top:8px">Telefon: <a href="tel:+4915117800264">+49 151 17800264</a></div>
+      <div class="line">Telefon: <a href="tel:+4915117800264">+49 151 17800264</a></div>
       <div class="line">E-Mail: <a href="mailto:driptothezone@gmail.com">driptothezone@gmail.com</a></div>
     </div>
 
-    <h3>Zusätzliche Abwicklung über Vinted</h3>
-    <p>Unabhängig von der direkten Widerrufserklärung können Sie die von Vinted im Bestellablauf bereitgestellten Funktionen nutzen. Solange die Bestellung noch nicht versandt wurde, kann sie nach dem derzeitigen Plattformablauf im Chat über die Bestellinformationen mit „Bestellung stornieren“ und Auswahl eines Grundes storniert werden.</p>
-    <p>Nach Zustellung kann über „Ich habe ein Problem“ eine Rückgabe oder Rückerstattung angestoßen werden. Im weiteren Ablauf können über Vinted je nach Fall eine Teilrückerstattung, eine vollständige Rückerstattung oder eine Rücksendung des Artikels abgewickelt werden.</p>
-    <p>Diese Plattformfunktionen sind zusätzliche Abwicklungswege. Sie beschränken weder Ihr gesetzliches Widerrufsrecht noch die Möglichkeit, den Widerruf unmittelbar gegenüber der Dripzone GbR zu erklären. Maßgeblich ist im Übrigen der jeweils von Vinted im konkreten Bestellvorgang bereitgestellte Ablauf.</p>
     <p>Zur Wahrung der Widerrufsfrist reicht es aus, dass Sie die Mitteilung über die Ausübung des Widerrufsrechts vor Ablauf der Widerrufsfrist absenden.</p>
-
-    <h2>Folgen des Widerrufs</h2>
+<h3>Zusätzliche Abwicklung bei Vinted-Käufen</h3>
+<p>Sie können zusätzlich die im jeweiligen Vinted-Bestellvorgang verfügbaren Funktionen nutzen. Ein bestimmtes Formular oder eine bestimmte Plattformfunktion ist für Ihre Widerrufserklärung nicht vorgeschrieben. Die Voraussetzungen und Fristen des plattformeigenen Rückerstattungsverfahrens beschränken weder Ihr gesetzliches Widerrufsrecht noch Ihre gesetzlichen Mängelrechte gegenüber der Dripzone GbR.</p>
+<h2>Folgen des Widerrufs</h2>
     <p>Wenn Sie diesen Vertrag widerrufen, haben wir Ihnen alle Zahlungen, die wir von Ihnen erhalten haben, einschließlich der Lieferkosten (mit Ausnahme der zusätzlichen Kosten, die sich daraus ergeben, dass Sie eine andere Art der Lieferung als die von uns angebotene, günstigste Standardlieferung gewählt haben), unverzüglich und spätestens binnen vierzehn (14) Tagen ab dem Tag zurückzuzahlen, an dem die Mitteilung über Ihren Widerruf dieses Vertrags bei uns eingegangen ist.</p>
-    <p>Für die Rückzahlung verwenden wir dasselbe Zahlungsmittel, das Sie bei der ursprünglichen Transaktion eingesetzt haben, es sei denn, mit Ihnen wurde ausdrücklich etwas anderes vereinbart. In keinem Fall werden Ihnen wegen der Rückzahlung Entgelte berechnet. Soweit die Zahlungsabwicklung über die Plattform Vinted erfolgte, wird auch die Rückzahlung über die hierfür von Vinted vorgesehenen Systeme abgewickelt.</p>
+    <p>Für die Rückzahlung verwenden wir dasselbe Zahlungsmittel, das Sie bei der ursprünglichen Transaktion eingesetzt haben, es sei denn, mit Ihnen wurde ausdrücklich etwas anderes vereinbart. In keinem Fall werden Ihnen wegen der Rückzahlung Entgelte berechnet.</p>
     <p>Wir können die Rückzahlung verweigern, bis wir die Waren wieder zurückerhalten haben oder bis Sie den Nachweis erbracht haben, dass Sie die Waren zurückgesandt haben, je nachdem, welches der frühere Zeitpunkt ist.</p>
 
     <h2>Rücksendung der Ware</h2>
@@ -584,60 +621,39 @@
 
     <h3>Hinweise zur Plattform Vinted</h3>
     <div class="note">
-      Die Plattform Vinted ist nicht Vertragspartei des zwischen Ihnen und der Dripzone GbR zustande gekommenen Kaufvertrages. Die Ausübung Ihres Widerrufsrechts können Sie unabhängig von den Vinted-internen Funktionen jederzeit direkt gegenüber der Dripzone GbR unter den oben genannten Kontaktdaten erklären. Der über Vinted angebotene Käuferschutz ist eine separate Leistung der Plattform Vinted und nicht Bestandteil des gesetzlichen Widerrufsrechts.
+      Die Plattform Vinted ist nicht Vertragspartei des zwischen Ihnen und der Dripzone GbR zustande gekommenen Kaufvertrages. Die Ausübung Ihres Widerrufsrechts können Sie unabhängig von den Vinted-internen Funktionen jederzeit direkt gegenüber der Dripzone GbR unter den oben genannten Kontaktdaten erklären. Das plattformeigene Rückerstattungsverfahren von Vinted besteht neben den gesetzlichen Rechten gegenüber der Dripzone GbR.
     </div>
-  </section>
+  
+</section>
 
   <!-- ============ MUSTER-WIDERRUFSFORMULAR ============ -->
   <section id="widerrufsformular">
-    <h1>Muster-Widerrufsformular</h1>
-    <div class="section-meta">Gesetzliches Muster nach Anlage 2 zu Art. 246a EGBGB · <strong>Stand: 20. August 2026</strong></div>
-
-    <div class="form-actions main-form-actions" aria-label="Aktionen für das Muster-Widerrufsformular">
-      <a class="form-action-btn" href="?formular=1#widerrufsformular">Druckansicht / PDF öffnen</a>
-      <button type="button" class="form-action-btn secondary" onclick="copyWiderrufsformular(this)">Formulartext kopieren</button>
-    </div>
-
-    <div class="form-actions standalone-form-actions" aria-label="Aktionen in der Druckansicht">
-      <a class="form-action-btn secondary" href="Rechtstexte.html#widerrufsformular">Zurück zu den Rechtstexten</a>
-      <button type="button" class="form-action-btn secondary" onclick="copyWiderrufsformular(this)">Formulartext kopieren</button>
-    </div>
-
-    <div class="note print-view-note">
-      <strong>Druckansicht:</strong> Auf dem Smartphone über das Browser-Menü bzw. „Teilen“ → „Drucken“ drucken oder als PDF sichern. Am Computer funktioniert Strg+P / Cmd+P.
-    </div>
-
-    <div id="widerrufsformular-inhalt">
-      <p>Wenn Sie den Vertrag widerrufen wollen, dann füllen Sie bitte dieses Formular aus und senden Sie es zurück.</p>
-
-      <p><strong>An:</strong></p>
-      <div class="contact-block">
-        <div class="name">Dripzone GbR</div>
-        <div class="line">Töpferecke 3</div>
-        <div class="line">02906 Kreba-Neudorf</div>
-        <div class="line">Deutschland</div>
-        <div class="line" style="margin-top:8px">E-Mail: <a href="mailto:driptothezone@gmail.com">driptothezone@gmail.com</a></div>
-      </div>
-
-      <p>Hiermit widerrufe(n) ich/wir <span style="color:var(--text3)">(*)</span> den von mir/uns <span style="color:var(--text3)">(*)</span> abgeschlossenen Vertrag über den Kauf der folgenden Waren <span style="color:var(--text3)">(*)</span> / die Erbringung der folgenden Dienstleistung <span style="color:var(--text3)">(*)</span>.</p>
-
-      <div class="form-block">
-        <div class="form-line" aria-label="Angabe der folgenden Waren oder Dienstleistung">&nbsp;</div>
-        <div class="form-line"><strong>Bestellt am</strong> <span style="color:var(--text3)">(*)</span> / <strong>erhalten am</strong> <span style="color:var(--text3)">(*)</span>:</div>
-        <div class="form-line"><strong>Name des / der Verbraucher(s):</strong></div>
-        <div class="form-line"><strong>Anschrift des / der Verbraucher(s):</strong></div>
-        <div class="form-line"><strong>Unterschrift des / der Verbraucher(s)</strong> <span style="color:var(--text3)">(nur bei Mitteilung auf Papier)</span></div>
-        <div class="form-line"><strong>Datum:</strong></div>
-      </div>
-
-      <p style="font-size:13px;color:var(--text3);margin-top:8px"><em>(*) Unzutreffendes streichen.</em></p>
-    </div>
-  </section>
+<h1>Muster-Widerrufsformular</h1>
+<div class="section-meta">Gesetzliches Muster nach Anlage 2 zu Art. 246a EGBGB · <strong>Stand: 23. Oktober 2026</strong></div>
+<div class="form-actions main-form-actions" aria-label="Formular herunterladen oder drucken"><a class="form-action-btn" href="Muster-Widerrufsformular.pdf" download>PDF herunterladen</a>
+<button type="button" class="form-action-btn secondary" onclick="printWithdrawal()">Drucken / als PDF speichern</button><a class="form-action-btn secondary" href="?formular=1#widerrufsformular">Nur das Formular öffnen</a></div>
+<div class="form-actions standalone-form-actions" aria-label="Formular herunterladen oder drucken"><a class="form-action-btn" href="Muster-Widerrufsformular.pdf" download>PDF herunterladen</a>
+<button type="button" class="form-action-btn secondary" onclick="printWithdrawal()">Drucken / als PDF speichern</button><a class="form-action-btn secondary" href="Rechtstexte.html#widerrufsformular">Zurück zu den Rechtstexten</a></div>
+<p class="form-help">Das PDF können Sie ausfüllen oder ausdrucken. Beim Drucken wählen Sie als Ziel einen Drucker oder „Als PDF speichern“. Falls der Browser in einer App den Druckdialog nicht öffnet, laden Sie das PDF herunter oder öffnen Sie diese Seite im normalen Browser. Das Formular wird hier nicht automatisch versendet.</p>
+<div id="widerrufsformular-inhalt" class="withdrawal-paper">
+<p class="form-intro">Wenn Sie den Vertrag widerrufen wollen, dann füllen Sie bitte dieses Formular aus und senden Sie es zurück.</p>
+<div class="form-recipient"><strong>An: Dripzone GbR</strong><br>Töpferecke 3 · 02906 Kreba-Neudorf · Deutschland<br>E-Mail: driptothezone@gmail.com</div>
+<p class="declaration">Hiermit widerrufe(n) ich/wir (*) den von mir/uns (*) abgeschlossenen Vertrag über den Kauf der folgenden Waren (*) / die Erbringung der folgenden Dienstleistung (*):</p>
+<div class="writing-field"><span>Waren / Dienstleistung</span><div class="write-line"></div><div class="write-line"></div></div>
+<div class="writing-field"><span>Bestellt am (*) / erhalten am (*)</span><div class="write-line"></div></div>
+<div class="writing-field"><span>Name des / der Verbraucher(s)</span><div class="write-line"></div></div>
+<div class="writing-field"><span>Anschrift des / der Verbraucher(s)</span><div class="write-line"></div><div class="write-line"></div></div>
+<div class="writing-field"><span>Unterschrift des / der Verbraucher(s) <small>(nur bei Mitteilung auf Papier)</small></span><div class="write-line"></div></div>
+<div class="writing-field"><span>Datum</span><div class="write-line"></div></div>
+<p class="form-footnote">(*) Unzutreffendes streichen.</p>
+</div>
+</section>
 
   <!-- ============ DATENSCHUTZ ============ -->
   <section id="datenschutz">
+
     <h1>Datenschutzerklärung</h1>
-    <div class="section-meta">für Verkäufe über die Plattform Vinted und die Bereitstellung dieser Rechtstextseite · <strong>Stand: 20. August 2026</strong> · Rechtsgrundlage: Art. 13 und 14 DSGVO</div>
+    <div class="section-meta">für Verkäufe über die Plattform Vinted und die Bereitstellung dieser Rechtstextseite · <strong>Stand: 23. Oktober 2026</strong> · Rechtsgrundlage: Art. 13 und 14 DSGVO</div>
 
     <h2>1. Verantwortlicher</h2>
     <p>Verantwortlicher im Sinne von Art. 4 Nr. 7 Datenschutz-Grundverordnung (DSGVO) für die Verarbeitung personenbezogener Daten im Zusammenhang mit Verkäufen über die Plattform Vinted ist:</p>
@@ -655,37 +671,23 @@
     <p>Ein Datenschutzbeauftragter wurde nicht bestellt, da die gesetzlichen Voraussetzungen hierfür (§ 38 Abs. 1 BDSG) nicht vorliegen.</p>
 
     <h2>2. Hosting dieser Rechtstextseite über GitHub Pages</h2>
-    <p>Diese Rechtstextseite wird über <strong>GitHub Pages</strong>, einen statischen Hostingdienst von GitHub, bereitgestellt. Beim Aufruf einer GitHub-Pages-Seite wird nach Angaben von GitHub die IP-Adresse des Besuchers zu Sicherheitszwecken protokolliert und gespeichert.</p>
-    <p>Wir nutzen GitHub Pages, um die gesetzlich erforderlichen Rechtstexte zuverlässig und öffentlich erreichbar bereitzustellen. Soweit uns die Einbindung des Hostingdienstes datenschutzrechtlich zuzurechnen ist, erfolgt sie auf Grundlage von <strong>Art. 6 Abs. 1 lit. f DSGVO</strong>. Unser berechtigtes Interesse liegt in der sicheren und technisch zuverlässigen Bereitstellung dieser Informationsseite.</p>
-    <p>GitHub verarbeitet personenbezogene Daten nach seiner Datenschutzerklärung auch in den Vereinigten Staaten und weiteren Ländern. GitHub gibt an, für internationale Datenübermittlungen unter anderem das EU-U.S. Data Privacy Framework und Standardvertragsklauseln zu nutzen. Weitere Informationen finden Sie in der <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement" target="_blank" rel="noopener" style="color:var(--accent)">GitHub Privacy Statement</a>.</p>
+    <p>Diese Rechtstextseite wird über <strong>GitHub Pages</strong>, einen statischen Hostingdienst von GitHub (GitHub, Inc. beziehungsweise GitHub B.V. gemäß den GitHub-Datenschutzhinweisen), bereitgestellt. Beim Aufruf einer GitHub-Pages-Seite wird nach Angaben von GitHub die IP-Adresse des Besuchers zu Sicherheitszwecken protokolliert und gespeichert.</p>
+    <p>Wir nutzen GitHub Pages, um die gesetzlich erforderlichen Rechtstexte zuverlässig und öffentlich erreichbar bereitzustellen. Unsere Nutzung des Hostingdienstes beruht auf <strong>Art. 6 Abs. 1 lit. f DSGVO</strong>. Unser berechtigtes Interesse liegt in der sicheren und technisch zuverlässigen Bereitstellung dieser Informationsseite.</p>
+    <p>GitHub verarbeitet personenbezogene Daten nach seiner Datenschutzerklärung auch in den Vereinigten Staaten und weiteren Ländern. GitHub gibt an, für internationale Datenübermittlungen unter anderem das EU-U.S. Data Privacy Framework und Standardvertragsklauseln zu nutzen. Weitere Informationen finden Sie in der <a href="https://docs.github.com/de/site-policy/privacy-policies/github-general-privacy-statement" target="_blank" rel="noopener" style="color:var(--accent)">GitHub-Datenschutzerklärung</a>.</p>
 
-    <h2>3. Verarbeitung personenbezogener Daten durch Vinted</h2>
-    <p>Für die technische Bereitstellung der Plattform Vinted (insbesondere Registrierung, Nutzerkonto, Zahlungsabwicklung, Kommunikation innerhalb der Plattform sowie die technische Bereitstellung der Dienste) ist ausschließlich die</p>
+    <h2>3. Vinted und Zahlungsdienstleister</h2>
+<p>Vinted UAB stellt die Plattform und ihre Kommunikations- und Bestellfunktionen bereit und verarbeitet personenbezogene Daten für eigene Zwecke in eigener Verantwortung. Unsere Verarbeitung zur Abwicklung des Kaufvertrags ist davon zu unterscheiden. Informationen zur Plattformverarbeitung enthält die <a href="https://www.vinted.de/privacy-policy" target="_blank" rel="noopener">Datenschutzerklärung von Vinted</a>.</p>
+<p>Die Zahlungsabwicklung erfolgt durch den für den konkreten Vorgang eingesetzten Zahlungsdienstleister. Die Vinted-Bedingungen nennen MangoPay SA, Adyen N.V. und Vinted Pay UAB als mögliche Anbieter des Vinted-Geldbeutels; für einzelne Zahlungsvorgänge können weitere autorisierte Zahlungsabwickler eingesetzt werden. Dies bedeutet nicht, dass alle Anbieter an jeder Transaktion beteiligt sind. Der jeweils zuständige Anbieter verarbeitet insbesondere Identitäts-, Zahlungs- und Transaktionsdaten und handelt für seine Zahlungsdienste in eigener datenschutzrechtlicher Verantwortung. Die hierfür geltenden Hinweise werden im Vinted-Zahlungs- beziehungsweise Geldbeutelvorgang bereitgestellt.</p>
+<p>Weitere Informationen: <a href="https://www.vinted.de/terms-and-conditions" target="_blank" rel="noopener">Vinted-Bedingungen, Abschnitte 8 und 9</a> sowie, soweit Vinted Pay eingesetzt wird, die <a href="https://vintedpay.com/de/privacy-policy" target="_blank" rel="noopener">Datenschutzerklärung von Vinted Pay</a>.</p>
 
-    <div class="contact-block">
-      <div class="name">Vinted UAB</div>
-      <div class="line">Švitrigailos g. 13</div>
-      <div class="line">LT-03228 Vilnius</div>
-      <div class="line">Litauen</div>
-    </div>
-
-    <p>eigenständig datenschutzrechtlich Verantwortlicher im Sinne der DSGVO. Auf Art, Umfang und Zwecke der Datenverarbeitung durch Vinted haben wir keinen Einfluss. Die Datenverarbeitung erfolgt auf Grundlage der zwischen dem Nutzer und Vinted bestehenden Nutzungsbedingungen sowie der Datenschutzerklärung von Vinted.</p>
-    <p>Weitere Informationen zur Datenverarbeitung durch Vinted finden Sie unter: <a href="https://www.vinted.de/privacy-policy" target="_blank" rel="noopener" style="color:var(--accent)">www.vinted.de/privacy-policy</a></p>
-
-    <h2>4. Erhebung und Verarbeitung personenbezogener Daten durch uns</h2>
+<h2>4. Erhebung und Verarbeitung personenbezogener Daten durch uns</h2>
 
     <h3>4.1 Welche Daten wir erhalten</h3>
-    <p>Im Rahmen von Verkäufen über die Plattform Vinted erhalten wir von Vinted ausschließlich diejenigen personenbezogenen Daten des Käufers, die für den Versand der Ware sowie für die Abwicklung des Kaufvertrages erforderlich sind. Hierbei handelt es sich insbesondere um folgende Daten, die uns über die von Vinted bereitgestellten Versandunterlagen (Versandschein) übermittelt werden:</p>
-    <ul>
-      <li>Vor- und Nachname des Käufers</li>
-      <li>Lieferadresse</li>
-      <li>Informationen zum gekauften Artikel (z. B. Artikelbeschreibung, Kaufpreis, Bestelldatum, Transaktions-ID)</li>
-      <li>ggf. Kommunikationsinhalte über das Vinted-Nachrichtensystem, soweit der Käufer uns kontaktiert</li>
-    </ul>
-    <p>Eine direkte Übermittlung von Kontaktdaten wie E-Mail-Adresse oder Telefonnummer des Käufers an uns erfolgt nicht.</p>
-
-    <h3>4.2 Zwecke der Verarbeitung</h3>
-    <p>Wir verarbeiten die uns über die Plattform Vinted übermittelten personenbezogenen Daten ausschließlich zu folgenden Zwecken:</p>
+<p>Wir verarbeiten die für Anfragen, Versand, Vertragsabwicklung, Buchhaltung und den Nachweis von Geschäftsvorgängen erforderlichen Daten. Diese stammen insbesondere von Ihnen selbst, aus Vinted-Bestell- und Transaktionsansichten, Nachrichten und ihren Anhängen, Versandunterlagen, Zahlungsbestätigungen sowie Konto- und Plattformexporten. Je nach Vorgang sind dies:</p>
+<ul><li>Name, Nutzername und Lieferanschrift</li><li>Artikelbeschreibung, Kaufpreis, Bestell-, Zahlungs- und Versanddaten sowie Transaktionskennungen</li><li>Kommunikationsinhalte und übermittelte Bilder oder Belege</li><li>E-Mail-Adresse oder Telefonnummer, soweit Sie uns diese mitteilen oder sie in erforderlichen Versand- oder Zahlungsunterlagen enthalten sind</li></ul>
+<p>Zu bereits abgeschlossenen früheren Direktverkäufen können außerdem Nachrichten und PayPal-Zahlungsbelege gespeichert sein. Diese werden weiterhin für noch erforderliche Vertragsabwicklung, gesetzliche Aufbewahrung und gegebenenfalls Rechtsansprüche verarbeitet; neue Verkäufe über Instagram werden hiermit nicht angeboten.</p>
+<h3>4.2 Zwecke der Verarbeitung</h3>
+    <p>Wir verarbeiten die für Anfragen und Verkäufe erhobenen personenbezogenen Daten zu folgenden Zwecken:</p>
     <ul>
       <li>Abwicklung und Erfüllung des Kaufvertrages</li>
       <li>Organisation und Durchführung des Versands der bestellten Ware</li>
@@ -693,25 +695,27 @@
       <li>Erfüllung gesetzlicher Verpflichtungen, insbesondere handels- und steuerrechtlicher Aufbewahrungspflichten (§ 147 AO, § 257 HGB)</li>
       <li>ggf. Geltendmachung, Ausübung und Verteidigung von Rechtsansprüchen</li>
     </ul>
-    <p>Eine darüber hinausgehende Verarbeitung der personenbezogenen Daten, insbesondere zu Werbe-, Analyse- oder Marketingzwecken, findet nicht statt.</p>
+    <p>Die Käuferdaten verwenden wir nicht für personalisierte Werbung oder Marketingprofile.</p>
 
     <h3>4.3 Rechtsgrundlagen</h3>
     <p>Rechtsgrundlagen für die Verarbeitung Ihrer personenbezogenen Daten sind:</p>
     <ul>
       <li><strong>Art. 6 Abs. 1 lit. b DSGVO</strong> (Vertragserfüllung) — für die Abwicklung des Kaufvertrages, den Versand der Ware sowie die Bearbeitung von Widerrufen und Reklamationen</li>
       <li><strong>Art. 6 Abs. 1 lit. c DSGVO</strong> (Erfüllung gesetzlicher Verpflichtungen) — für die Einhaltung handels- und steuerrechtlicher Aufbewahrungspflichten</li>
-      <li><strong>Art. 6 Abs. 1 lit. f DSGVO</strong> (berechtigte Interessen) — für die Geltendmachung, Ausübung oder Verteidigung von Rechtsansprüchen</li>
+      <li><strong>Art. 6 Abs. 1 lit. f DSGVO</strong> (berechtigte Interessen) — für die sichere Organisation und Sicherung unserer Geschäftsunterlagen, die Bearbeitung allgemeiner Anfragen sowie die Geltendmachung, Ausübung oder Verteidigung von Rechtsansprüchen</li>
     </ul>
 
     <h2>5. Weitergabe personenbezogener Daten</h2>
-    <p>Eine Weitergabe Ihrer personenbezogenen Daten erfolgt ausschließlich, soweit dies zur Abwicklung des Kaufvertrages erforderlich oder gesetzlich vorgeschrieben ist. Empfänger der Daten können insbesondere sein:</p>
+    <p>Eine Weitergabe erfolgt, soweit sie für die in dieser Erklärung beschriebenen Zwecke erforderlich ist und eine Rechtsgrundlage besteht. Empfänger können insbesondere sein:</p>
     <ul>
-      <li><strong>Versanddienstleister</strong> (z. B. DHL, Hermes, DPD), soweit dies für den Versand der Ware erforderlich ist — Rechtsgrundlage: Art. 6 Abs. 1 lit. b DSGVO</li>
+      <li><strong>Versanddienstleister</strong> (z. B. DHL, Hermes, DPD oder GLS), soweit dies für den Versand der Ware erforderlich ist — Rechtsgrundlage: Art. 6 Abs. 1 lit. b DSGVO</li>
       <li><strong>Steuerberater und Finanzbehörden</strong>, sofern eine gesetzliche Verpflichtung zur Weitergabe besteht — Rechtsgrundlage: Art. 6 Abs. 1 lit. c DSGVO</li>
       <li><strong>Buchhaltungssoftware-Anbieter</strong> (SevDesk GmbH, Offenburg), als Auftragsverarbeiter im Sinne von Art. 28 DSGVO für die elektronische Buchhaltung</li>
       <li><strong>Rechtsanwälte und Behörden</strong>, sofern dies zur Geltendmachung oder Abwehr rechtlicher Ansprüche erforderlich ist — Rechtsgrundlage: Art. 6 Abs. 1 lit. f DSGVO</li>
     </ul>
-    <p>Eine eigenständige Übermittlung der im Rahmen der Vinted-Verkäufe erhaltenen Käuferdaten in Staaten außerhalb der Europäischen Union (Drittländer) findet durch uns nicht statt. Für die technische Verarbeitung beim Hosting dieser Rechtstextseite über GitHub Pages gelten die Hinweise in Ziffer 2.</p>
+    <p>Für die Ablage, Zuordnung und Sicherung von Bestellunterlagen, Nachrichten, Belegbildern und Zahlungsnachweisen nutzen wir Google Drive (Google), Dropbox und OneDrive (Microsoft). Diese Anbieter erhalten die in den gespeicherten Dokumenten enthaltenen personenbezogenen Daten. Die Nutzung dient der Vertragsabwicklung, der Erfüllung gesetzlicher Dokumentations- und Aufbewahrungspflichten sowie unserem berechtigten Interesse an einer geordneten, verlässlichen und gesicherten Geschäftsorganisation (je nach Zweck Art. 6 Abs. 1 lit. b, c oder f DSGVO).</p>
+<p>Bei den eingesetzten Cloud-Diensten sind Verarbeitungen durch Anbieter und verbundene Unternehmen außerhalb der EU beziehungsweise des EWR, insbesondere in den USA, möglich. Die Anbieter beschreiben hierfür Angemessenheitsbeschlüsse einschließlich des EU-US Data Privacy Framework für teilnehmende US-Unternehmen und, je nach Übermittlung, Standardvertragsklauseln. Welche Grundlage greift, richtet sich nach Anbieter, Empfänger und Dienst. Weitere Informationen zu Empfängern, Übermittlungen und den jeweiligen Garantien finden Sie in den <a href="https://policies.google.com/privacy?hl=de" target="_blank" rel="noopener">Google-Datenschutzhinweisen</a>, der <a href="https://www.dropbox.com/privacy" target="_blank" rel="noopener">Dropbox-Datenschutzerklärung</a> und den <a href="https://privacy.microsoft.com/de-de/privacystatement" target="_blank" rel="noopener">Microsoft-Datenschutzbestimmungen</a>. Auskünfte zu den für Ihre Daten eingesetzten Diensten und Schutzvorkehrungen können Sie auch bei uns anfordern.</p>
+<p>Für die technische Bereitstellung dieser Rechtstextseite über GitHub Pages gelten die gesonderten Hinweise in Ziffer 2. Die Veröffentlichung dieser Rechtstexte bedeutet keine Veröffentlichung Ihrer Bestell- oder Zahlungsunterlagen auf dieser Seite.</p>
 
     <h2>6. Speicherdauer</h2>
     <p>Wir speichern Ihre personenbezogenen Daten nur so lange, wie dies für die jeweiligen Verarbeitungszwecke erforderlich ist.</p>
@@ -719,7 +723,8 @@
     <p><strong>Aufgrund gesetzlicher Aufbewahrungspflichten</strong> nach § 147 Abgabenordnung (AO) und – soweit anwendbar – § 257 Handelsgesetzbuch (HGB) gelten je nach Unterlagenart unterschiedliche Fristen. Buchungsbelege sind grundsätzlich <strong>acht Jahre</strong> aufzubewahren; bestimmte Bücher, Aufzeichnungen, Inventare und Jahresabschlüsse unterliegen grundsätzlich einer <strong>zehnjährigen</strong> Aufbewahrungsfrist. Für Geschäfts- und Handelsbriefe gelten grundsätzlich <strong>sechs Jahre</strong>.</p>
     <p>Nach Ablauf der jeweils einschlägigen Aufbewahrungsfrist werden die Daten gelöscht, sofern keine andere rechtmäßige Grundlage für eine weitere Speicherung besteht.</p>
 
-    <h2>7. Ihre Rechte als betroffene Person</h2>
+    <p>Anfragen ohne anschließenden Vertrag löschen wir, sobald die Bearbeitung abgeschlossen ist und keine gesetzlichen Aufbewahrungspflichten oder berechtigten Gründe, etwa zur Rechtsverteidigung, entgegenstehen. Vertragsdaten sind für die Abwicklung erforderlich; ohne notwendige Angaben kann eine Bestellung gegebenenfalls nicht durchgeführt werden.</p>
+<h2>7. Ihre Rechte als betroffene Person</h2>
     <p>Ihnen stehen als betroffene Person nach der Datenschutz-Grundverordnung insbesondere folgende Rechte zu:</p>
     <ul>
       <li><strong>Recht auf Auskunft</strong> gemäß Art. 15 DSGVO — über die Sie betreffenden personenbezogenen Daten</li>
@@ -729,14 +734,13 @@
       <li><strong>Recht auf Datenübertragbarkeit</strong> gemäß Art. 20 DSGVO — Erhalt Ihrer Daten in einem strukturierten, gängigen und maschinenlesbaren Format</li>
       <li><strong>Recht auf Widerspruch</strong> gegen die Verarbeitung gemäß Art. 21 DSGVO — insbesondere gegen Verarbeitungen auf Grundlage berechtigter Interessen</li>
     </ul>
-    <p>Zur Ausübung Ihrer Rechte können Sie sich jederzeit formlos an die oben in Ziffer 1 angegebenen Kontaktdaten wenden. Die Ausübung Ihrer Rechte ist für Sie grundsätzlich kostenfrei.</p>
+    <p>Soweit wir Daten auf Grundlage berechtigter Interessen verarbeiten, können Sie aus Gründen Ihrer besonderen Situation Widerspruch einlegen. Soweit eine Verarbeitung auf Ihrer Einwilligung beruht, können Sie diese jederzeit mit Wirkung für die Zukunft widerrufen. Zur Ausübung Ihrer Rechte können Sie sich jederzeit formlos an die oben in Ziffer 1 angegebenen Kontaktdaten wenden. Die Ausübung Ihrer Rechte ist für Sie grundsätzlich kostenfrei.</p>
 
     <h2>8. Beschwerderecht bei der Aufsichtsbehörde</h2>
     <p>Sie haben unbeschadet anderweitiger verwaltungsrechtlicher oder gerichtlicher Rechtsbehelfe das Recht, sich bei einer Datenschutzaufsichtsbehörde über die Verarbeitung Ihrer personenbezogenen Daten zu beschweren (Art. 77 DSGVO). Für uns zuständige Aufsichtsbehörde ist:</p>
 
     <div class="contact-block">
       <div class="name">Sächsische Datenschutz- und Transparenzbeauftragte</div>
-      <div class="line">Dr. Juliane Hundert</div>
       <div class="line">Devrientstraße 1</div>
       <div class="line">01067 Dresden</div>
       <div class="line">Deutschland</div>
@@ -751,15 +755,20 @@
     <p>Eine automatisierte Entscheidungsfindung einschließlich Profiling im Sinne von Art. 22 DSGVO findet durch uns nicht statt.</p>
 
     <h2>11. Änderungen dieser Datenschutzerklärung</h2>
-    <p>Wir behalten uns vor, diese Datenschutzerklärung anzupassen, sofern dies aufgrund geänderter gesetzlicher Vorgaben, behördlicher Anforderungen oder aufgrund von Änderungen der Plattform Vinted erforderlich wird. Die jeweils aktuelle Fassung ist über unser Vinted-Profil abrufbar. Maßgeblich ist die zum Zeitpunkt der Verarbeitung gültige Fassung.</p>
-  </section>
+    <p>Wir behalten uns vor, diese Datenschutzerklärung anzupassen, sofern dies aufgrund geänderter gesetzlicher Vorgaben, behördlicher Anforderungen oder aufgrund von Änderungen der Plattform Vinted erforderlich wird. Die jeweils aktuelle Fassung ist auf dieser Rechtstextseite abrufbar. Maßgeblich ist die zum Zeitpunkt der Verarbeitung gültige Fassung.</p>
+  
+</section>
 
+<section id="gewaehrleistung" aria-labelledby="guarantee-title"><h1 id="guarantee-title">Gesetzliche Gewährleistung</h1>
+<p>Allgemeiner EU-Hinweis zu Ihren gesetzlichen Rechten beim Warenkauf. Unsere ergänzenden Hinweise stehen in <a href="#agb">§ 6 der AGB</a>.</p>
+<a href="EU-Gewaehrleistungshinweis.svg" target="_blank" rel="noopener" aria-label="EU-Gewährleistungshinweis in voller Größe öffnen"><img class="guarantee-notice" src="EU-Gewaehrleistungshinweis.svg" alt="EU-Hinweis zur gesetzlichen Gewährleistung: mindestens zwei Jahre; kostenlose Nachbesserung oder Ersatzlieferung bei mangelhafter Ware; unter bestimmten Voraussetzungen Preisminderung oder Erstattung. Vollständiger Hinweis als Grafik." loading="lazy"></a>
+</section>
 </main>
 
 <footer>
   <div class="footer-inner">
     <strong>Dripzone GbR</strong> · Töpferecke 3 · 02906 Kreba-Neudorf · USt-ID: DE454599612<br>
-    <span style="color:var(--text3)">Stand der Rechtstexte: 20. August 2026</span>
+    <span style="color:var(--text3)">Stand der Rechtstexte: 23. Oktober 2026</span>
     <div class="footer-links">
       <a href="#impressum">Impressum</a> ·
       <a href="#agb">AGB</a> ·
@@ -770,60 +779,25 @@
 </footer>
 
 <script>
-  // Aktiver Tab beim Scrollen markieren
-  const sections = document.querySelectorAll('section[id]');
-  const navLinks = document.querySelectorAll('nav.tabs a');
-
-  function updateActiveTab() {
-    const scrollPos = window.scrollY + 120;
-    let current = '';
-    sections.forEach(s => {
-      if (scrollPos >= s.offsetTop) current = s.id;
-    });
-    navLinks.forEach(a => {
-      a.classList.toggle('active', a.getAttribute('data-tab') === current);
-    });
-  }
-
-  window.addEventListener('scroll', updateActiveTab, { passive: true });
-  window.addEventListener('load', updateActiveTab);
-
-  // ?formular=1 öffnet eine eigenständige, druckfreundliche Ansicht ohne
-  // window.print(). Das ist robuster in mobilen In-App-Browsern (z. B. Vinted).
-  const params = new URLSearchParams(window.location.search);
-  if (params.get('formular') === '1') {
-    document.body.classList.add('formularansicht');
-    document.title = 'Muster-Widerrufsformular — Dripzone GbR';
-  }
-
-  async function copyWiderrufsformular(button) {
-    const source = document.getElementById('widerrufsformular-inhalt');
-    if (!source) return;
-    const text = source.innerText.trim();
-    const original = button.textContent;
-
-    try {
-      if (navigator.clipboard && window.isSecureContext) {
-        await navigator.clipboard.writeText(text);
-      } else {
-        const area = document.createElement('textarea');
-        area.value = text;
-        area.setAttribute('readonly', '');
-        area.style.position = 'fixed';
-        area.style.opacity = '0';
-        document.body.appendChild(area);
-        area.select();
-        const ok = document.execCommand('copy');
-        document.body.removeChild(area);
-        if (!ok) throw new Error('copy failed');
-      }
-      button.textContent = 'Kopiert';
-    } catch (err) {
-      button.textContent = 'Kopieren nicht möglich';
-    }
-
-    window.setTimeout(() => { button.textContent = original; }, 1800);
-  }
+const sections = document.querySelectorAll('section[id]');
+const navLinks = document.querySelectorAll('nav.tabs a');
+function updateActiveTab() {
+  let current = '';
+  const offset = (document.querySelector('header')?.getBoundingClientRect().height || 0) + 18;
+  sections.forEach(s => { if (window.scrollY + offset >= s.offsetTop) current = s.id; });
+  navLinks.forEach(a => { const active = a.dataset.tab === current; a.classList.toggle('active',active); if(active) a.setAttribute('aria-current','location'); else a.removeAttribute('aria-current'); });
+}
+window.addEventListener('scroll', updateActiveTab, {passive:true});
+window.addEventListener('load', updateActiveTab);
+if(new URLSearchParams(location.search).get('formular') === '1') {
+  document.body.classList.add('formularansicht');
+  document.title = 'Muster-Widerrufsformular — Dripzone GbR';
+}
+function printWithdrawal() {
+  document.body.classList.add('print-widerruf');
+  window.print();
+}
+window.addEventListener('afterprint', () => document.body.classList.remove('print-widerruf'));
 </script>
 
 </body>
